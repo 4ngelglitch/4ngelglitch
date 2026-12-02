@@ -20,7 +20,7 @@ ASK to add me on discord or other socials !
    ꦌ.݁‿̩͙◞˖~◜ ͡ 𑁧｡‿̩͙𐓨◜ ͡ ◝⑅◟_𓂃.݁ ੭
 
 Little bit about me ~ !
-ε( ∈ 。· ɷ ·)♡ Hy/hym/hys 𝜗ৎ trans masc
+ε( ∈ 。· ɷ ·) 𝜗ৎ trans masc
 
 ʚ૮₍⑅> ⩊ <⑅₎აɞ I'm an artist and poet and love all things creative, pls pls show me your art I'd love to see it<3
 
